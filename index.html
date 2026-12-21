@@ -2155,4 +2155,22 @@ draw=function(){
 draw();
 })();
 </script>
+<style id="kanjiuni">
+/* Satu font kanji untuk semua (Mincho, seperti pilihan jawaban) */
+:root{--lat:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Arial}
+:root[data-pal="astrolab"]{--lat:"Cormorant Garamond",Georgia}
+:root[data-pal="neon"]{--lat:ui-monospace,Menlo,Consolas}
+@font-face{font-family:MinchoOpt;font-weight:400;src:local("Hiragino Mincho ProN"),local("Hiragino Mincho Pro"),local("Yu Mincho"),local("YuMincho"),local("MS Mincho"),local("Noto Serif CJK JP"),local("NotoSerifCJKjp-Regular"),local("Source Han Serif JP"),local("IPAexMincho");unicode-range:U+3000-30FF,U+31F0-31FF,U+3400-4DBF,U+4E00-9FFF,U+FF01-FF60;size-adjust:130%}
+@font-face{font-family:MinchoOpt;font-weight:700;src:local("Hiragino Mincho ProN W6"),local("Yu Mincho Demibold"),local("Noto Serif CJK JP Bold"),local("NotoSerifCJKjp-Bold"),local("Hiragino Mincho ProN"),local("Hiragino Mincho Pro"),local("Yu Mincho"),local("YuMincho"),local("MS Mincho"),local("Noto Serif CJK JP"),local("NotoSerifCJKjp-Regular"),local("Source Han Serif JP"),local("IPAexMincho");unicode-range:U+3000-30FF,U+31F0-31FF,U+3400-4DBF,U+4E00-9FFF,U+FF01-FF60;size-adjust:130%}
+html body,html button,html input,html textarea,html select,html #kjp,html .kjk,html #kjc .k,html .card .face .big,html .card .face .sub,html .card .face .id{font-family:MinchoPlain,var(--lat),"Noto Serif JP",serif!important}
+/* Pilihan ganda: kanji = ukuran hiragana */
+html .pgb,html .opt{font-family:MinchoOpt,MinchoPlain,var(--lat),"Noto Serif JP",serif!important}
+</style>
+<style id="pgsoft">
+/* Pilihan ganda: satu warna tenang, garis tepi tipis senada tema */
+html .pgb{background:color-mix(in srgb,var(--tx) 8%,var(--card))!important;color:var(--tx)!important;text-shadow:none!important;font-weight:600;border:1.5px solid color-mix(in srgb,var(--ac) 38%,var(--card))!important;box-shadow:none!important}
+html .pgb:active{background:color-mix(in srgb,var(--tx) 14%,var(--card))!important;filter:none}
+html .pgb::after{background:color-mix(in srgb,#4a9a74 45%,var(--card))!important}
+html .pgb.fbno::after{background:color-mix(in srgb,#c4625c 45%,var(--card))!important}
+</style>
 </body></html>
